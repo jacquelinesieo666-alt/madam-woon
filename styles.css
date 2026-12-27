@@ -1,0 +1,117 @@
+:root {
+  color-scheme: light;
+  --paper: #fffdf9;
+  --ink: #382b28;
+  --muted: #685650;
+  --accent: #913f36;
+  --line: #eee1d7;
+  --serif: "Songti SC", "Noto Serif CJK SC", SimSun, serif;
+  font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; }
+html { scroll-behavior: smooth; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; }
+img { display: block; max-width: 100%; }
+h1, h2, h3, p, figure { margin: 0; }
+a:focus-visible, button:focus-visible { outline: 2px solid #a74439; outline-offset: 5px; }
+.skip { position: fixed; top: 10px; left: 10px; z-index: 2; padding: 12px; background: white; transform: translateY(-150%); }
+.skip:focus { transform: none; }
+.wrap { width: min(1120px, calc(100% - 72px)); margin-inline: auto; }
+.site-header { border-bottom: 1px solid var(--line); }
+.header-inner { min-height: 80px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+.brand { display: inline-flex; align-items: center; gap: 12px; }
+.brand-icon { width: 42px; height: 42px; display: grid; place-items: center; color: var(--accent); border: 1px solid #e6c3b4; border-radius: 50%; background: #f9eae3; font: bold 22px var(--serif); }
+.brand strong { display: block; letter-spacing: .09em; }
+.brand small { display: block; color: var(--muted); font: 13px Georgia, serif; margin-top: 3px; }
+nav { display: flex; align-items: center; gap: clamp(18px, 4vw, 49px); color: var(--muted); font-size: 14px; }
+nav a:hover, .footer a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 5px; }
+.button { display: inline-flex; gap: 12px; align-items: center; justify-content: center; padding: 12px 19px; min-height: 44px; border: 1px solid transparent; border-radius: 99px; font-size: 14px; font-weight: 700; }
+.header-button { color: var(--accent); border-color: #dfb6a8; }
+.header-button:hover { background: #f6e6df; }
+.hero { background: radial-gradient(ellipse at 90% 85%, #f3d9ce 0%, transparent 58%), #fbefe8; overflow: hidden; }
+.hero-inner { min-height: 515px; display: grid; grid-template-columns: 1.3fr 1fr; align-items: center; gap: 42px; padding-block: 39px 56px; }
+.hero-copy { padding-block: 15px; }
+.eyebrow { color: var(--accent); display: flex; align-items: center; gap: 11px; font-size: 13px; font-weight: 700; letter-spacing: .15em; }
+.eyebrow span { width: 25px; height: 1px; background: currentColor; }
+h1 { margin-top: 23px; font: bold clamp(38px, 5.5vw, 74px)/1.2 var(--serif); letter-spacing: -.06em; }
+h1 em { color: var(--accent); font-style: normal; }
+.intro { max-width: 385px; margin-top: 24px; color: var(--muted); font-size: 16px; line-height: 1.9; }
+.hero-actions { margin-top: 27px; display: flex; flex-wrap: wrap; align-items: center; gap: 13px 24px; }
+.primary { background: var(--accent); color: #fff; padding: 13px 22px; }
+.primary:hover { background: #76332b; }
+.text-link { color: var(--accent); font-size: 14px; font-weight: 700; padding-block: 10px; }
+.text-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+.portrait { position: relative; isolation: isolate; width: min(100%, 343px); margin-inline: auto; }
+.portrait::before { content: ""; position: absolute; z-index: -1; inset: 12px -13px -9px 12px; border: 1px solid #ba8174; border-radius: 49% 49% 16px 16px / 37% 37% 16px 16px; }
+.portrait img { width: 100%; height: 408px; object-fit: cover; object-position: 50% 31%; border-radius: 49% 49% 16px 16px / 37% 37% 16px 16px; }
+.portrait figcaption { position: absolute; bottom: 17px; left: -15px; display: grid; gap: 5px; min-width: 144px; padding: 12px 20px; background: var(--paper); border: 1px solid var(--line); border-radius: 8px; box-shadow: 0 6px 18px #49281c14; }
+.portrait figcaption strong { letter-spacing: .1em; }
+.portrait figcaption span { color: var(--muted); font: 13px Georgia, serif; }
+.services { padding-block: 54px 60px; }
+h2 { font: bold clamp(26px, 3.25vw, 39px)/1.3 var(--serif); letter-spacing: -.035em; }
+.service-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 22px; }
+.service { position: relative; display: flex; align-items: flex-start; gap: 14px; padding: 21px 17px; border: 1px solid var(--line); border-radius: 15px; background: #fff; }
+a.service:hover { border-color: #ba8174; }
+.service-icon { flex: 0 0 42px; height: 42px; display: grid; place-items: center; border-radius: 50%; font: bold 25px/1 Georgia, serif; }
+.peach { background: #f7e5df; color: #913f36; }
+.green { background: #e8eee2; color: #4a6341; }
+.gold { background: #f8eed7; color: #82571d; }
+.service h3 { font-size: 16px; margin-bottom: 7px; }
+.service p, .section-heading p { color: var(--muted); font-size: 14px; line-height: 1.7; }
+.service-arrow { color: var(--accent); position: absolute; right: 13px; top: 14px; }
+.meal-section { background: #f8f2eb; padding-block: 60px 68px; }
+.section-heading p { margin-top: 9px; }
+.meal-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 19px; margin-top: 25px; }
+.meal { overflow: hidden; background: var(--paper); border: 1px solid var(--line); border-radius: 14px; }
+.meal img { width: 100%; height: auto; aspect-ratio: 1.42; object-fit: cover; }
+.meal:hover { border-color: #bf8a7d; }
+.meal-copy { position: relative; padding: 15px 39px 19px 17px; }
+.meal-copy > span { color: var(--accent); font-size: 13px; }
+.meal h3 { margin-top: 6px; font-size: 16px; }
+.meal-arrow { position: absolute; right: 17px; bottom: 20px; }
+.booking { padding-block: 56px; }
+.booking-inner { display: flex; justify-content: space-between; align-items: center; gap: 24px; border-radius: 20px; background: #573630; color: #fff8f3; padding: clamp(23px, 5vw, 52px); }
+.booking p { margin-top: 12px; color: #f1dcd3; font-size: 14px; line-height: 1.7; }
+.contact-button { background: #fff5ed; color: #76332b; flex-shrink: 0; }
+.contact-button:hover { background: #f6dbd0; }
+.footer { border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; gap: 16px; min-height: 65px; color: var(--muted); font-size: 13px; }
+.footer span span { margin-left: 8px; font-family: Georgia, serif; }
+.lightbox { width: fit-content; max-width: calc(100vw - 28px); max-height: calc(100dvh - 28px); border: 1px solid var(--line); border-radius: 15px; padding: 12px; background: var(--paper); color: var(--ink); }
+.lightbox::backdrop { background: #2a1c19d9; }
+.photo-header { display: flex; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 10px; }
+.photo-header h2 { font: inherit; font-weight: 700; }
+.close { border: 1px solid var(--line); border-radius: 50%; background: #f7e5df; color: var(--accent); width: 44px; height: 44px; cursor: pointer; font-size: 24px; }
+.lightbox img { width: auto; max-height: 77dvh; object-fit: contain; }
+@media (max-width: 900px) {
+  .service-grid { gap: 10px; }
+  .service { padding: 16px 12px; gap: 8px; }
+  .service-icon { flex-basis: 34px; height: 34px; font-size: 20px; }
+}
+@media (max-width: 720px) {
+  .wrap { width: calc(100% - 38px); }
+  .header-inner { flex-wrap: wrap; gap: 12px; padding-top: 12px; }
+  nav { order: 1; width: 100%; gap: 14px; justify-content: space-between; }
+  nav a { padding-block: 5px 12px; }
+  .hero-inner { grid-template-columns: 1fr; gap: 22px; padding-block: 27px 37px; }
+  h1 { margin-top: 17px; }
+  .intro { margin-top: 16px; }
+  .hero-actions { margin-top: 18px; }
+  .portrait { width: min(100% - 36px, 300px); }
+  .portrait img { height: 320px; }
+  .services, .meal-section, .booking { padding-block: 38px; }
+  .service-grid { grid-template-columns: 1fr; }
+  .service { padding: 17px 15px; gap: 13px; }
+  .meal-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .booking-inner { align-items: flex-start; flex-direction: column; gap: 17px; }
+}
+@media (max-width: 360px) {
+  h1 { font-size: 34px; }
+  .meal-grid { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
